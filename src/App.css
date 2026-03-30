@@ -1,0 +1,29 @@
+*{
+  margin:0;
+  padding: 0;
+}
+.bg-cafe{
+  background-color: #503421;
+
+}
+.navbar-nav .nav-link {
+  font-weight: 900;
+  color:white;
+  font-size: 30px;
+  gap: 50px;
+}
+.navbar-nav .nav-item {
+  margin-right: 100px;
+  padding-left: 20px;
+ 
+
+}
+.logoNavbar{
+  width: 120px;
+
+  
+
+}
+.input-group{
+  width: 400px;
+}
